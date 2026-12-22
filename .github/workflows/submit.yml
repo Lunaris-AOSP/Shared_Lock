@@ -1,0 +1,65 @@
+name: Submit
+on:
+  issues:
+    types: [opened, edited, reopened]
+  workflow_dispatch:
+    inputs:
+      issue:
+        description: Issue number
+        required: true
+        type: number
+permissions:
+  contents: write
+  issues: write
+concurrency:
+  group: submit-${{ github.event.issue.number || inputs.issue }}
+jobs:
+  submit:
+    if: >-
+      github.event_name == 'workflow_dispatch' ||
+      (github.event.issue.state == 'open' && contains(github.event.issue.body, '### Design name'))
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      ISSUE: ${{ github.event.issue.number || inputs.issue }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Check and publish
+        run: |
+          issue="$RUNNER_TEMP/issue.json"
+          gh issue view "$ISSUE" --json number,state,body > "$issue"
+          [ "$(jq -r .state "$issue")" = OPEN ] || exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for attempt in 1 2 3 4 5; do
+            git fetch -q origin main
+            git reset -q --hard origin/main
+            status=0
+            result=$(python tools/submit.py "$issue" "$RUNNER_TEMP/files") || status=$?
+            if [ "$status" = 3 ]; then
+              printf 'This design was not added:\n\n```\n%s\n```\n\nEdit this issue to fix it and it will be checked again. The [guide](https://github.com/%s/blob/main/CONTRIBUTING.md#if-the-check-fails) explains the common messages.\n' \
+                "$result" "$GH_REPO" | gh issue comment "$ISSUE" --body-file -
+              exit 0
+            fi
+            [ "$status" = 0 ] || exit "$status"
+            git add index.json "designs/$result"
+            git commit -q -m "Add $result from #$ISSUE"
+            if git push -q origin HEAD:main; then
+              gh issue close "$ISSUE" --reason completed \
+                --comment "Added as \`$result\`. It shows up in Explore in about five minutes. Thank you for sharing!"
+              exit 0
+            fi
+            sleep $((attempt * 2))
+          done
+          exit 1
+      - name: Report a problem
+        if: failure()
+        run: gh issue comment "$ISSUE" --body "Something went wrong while adding this design. A maintainer will take a look."

@@ -23,6 +23,7 @@ python tools/gallery.py review ice
 python tools/gallery.py check
 ```
 
+- **Issues:** a design sent with the form is checked, published and closed by the `Submit` workflow, without a review. To retry one, run the workflow with its issue number. To pause this, disable the workflow in the Actions tab.
 - **Review:** `review` lists the text and files inside a design. Run it before you merge a pull request, and look at the photos too.
 - **Publish:** `index.json` updates itself after a merge to `main`. Phones can take about five minutes to see the change. GitHub Actions needs permission to push to `main`.
 - **Feature:** set `"featured": true` in the design's `meta.json` to show it first.

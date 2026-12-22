@@ -2,6 +2,9 @@ name: Share a design
 description: Submit a lock screen or clock made with LockStyles
 title: "Design: "
 body:
+  - type: markdown
+    attributes:
+      value: Your design is checked and published automatically. Everyone can see and download it, so leave out anything private.
   - type: input
     id: name
     attributes:

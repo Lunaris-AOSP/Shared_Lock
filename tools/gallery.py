@@ -53,6 +53,7 @@ REFERENCES = {
     "PHOTO": re.compile(r"[A-Za-z0-9_-]{1,64}\.jpg"),
     "SUBJECT": re.compile(r"subject\.(png|webp|gif)"),
 }
+IMAGE_FORMATS = ("PNG", "JPEG", "WEBP", "GIF", "BMP")
 SUBJECT_FORMATS = {"png": "PNG", "webp": "WEBP", "gif": "GIF"}
 META_KEYS = {"name", "author", "description", "category", "tags", "added", "featured"}
 PRIVATE_PATH = re.compile(r"(/data/|/storage/|/sdcard|content://|file://)", re.IGNORECASE)
@@ -82,7 +83,7 @@ def load_json(data, what):
         raise DesignError(f"{what} is not valid JSON: {error}") from None
 
 
-def open_image(data, what, formats=None):
+def open_image(data, what, formats=IMAGE_FORMATS):
     try:
         with Image.open(io.BytesIO(data), formats=formats) as image:
             need(image.width * image.height <= MAX_IMAGE_PIXELS, f"{what} is too large")
@@ -359,7 +360,7 @@ def build(root):
 
 def make_preview(source, target):
     image, _, _ = open_image(source.read_bytes(), source.name)
-    with Image.open(source) as original:
+    with Image.open(source, formats=IMAGE_FORMATS) as original:
         image = ImageOps.exif_transpose(original).convert("RGB")
     ratio = image.width / image.height
     need(PREVIEW_RATIO[0] <= ratio <= PREVIEW_RATIO[1], "the screenshot must be a full portrait screenshot")

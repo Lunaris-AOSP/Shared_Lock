@@ -11,7 +11,7 @@ Take it on your real lock screen, with notifications hidden. Don't crop it.
 
 ## 3. Send it
 
-[Fill in this form](https://github.com/Lunaris-AOSP/Shared_Lock/issues/new?template=design.yml) and attach the file and the screenshot. We will add it for you.
+[Fill in this form](https://github.com/Lunaris-AOSP/Shared_Lock/issues/new?template=design.yml) and attach the file and the screenshot. Your design is checked and published automatically, usually within a few minutes. If something is wrong, you get a comment that says what to fix. Edit the issue and it is checked again.
 
 ## Before you send it
 
