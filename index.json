@@ -56,6 +56,21 @@
       "featured": false
     },
     {
+      "id": "maid",
+      "name": "Maid",
+      "author": "Ghosuto",
+      "description": "",
+      "category": "anime",
+      "tags": [],
+      "kind": "lockscreen",
+      "format": 2,
+      "size": 1037135,
+      "sha256": "ed9e7d6876205ebd65d12c78d3aa6cedd43e20b1038a07db18d55bb27e0a03a2",
+      "preview_sha256": "4aa49ffa19c4bcb3dbdd3e1f2591b3965397d9cb85569bc054325e542a08596c",
+      "added": "2026-12-22",
+      "featured": false
+    },
+    {
       "id": "sunshine",
       "name": "Sunshine",
       "author": "Ghosuto",
