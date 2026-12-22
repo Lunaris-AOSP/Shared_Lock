@@ -1,5 +1,7 @@
 # Share a design
 
+> **Submissions are closed for now.** Only people with access to this repository can send designs.
+
 ## 1. Save it
 
 - **Lock screen:** open LockStyles, go to **All lock screens** and swipe down on the one you want to share.
