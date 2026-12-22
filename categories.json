@@ -1,0 +1,10 @@
+[
+  {"id": "minimal", "name": "Minimal"},
+  {"id": "photo", "name": "Photo"},
+  {"id": "depth", "name": "Depth"},
+  {"id": "dark", "name": "Dark"},
+  {"id": "colourful", "name": "Colourful"},
+  {"id": "nature", "name": "Nature"},
+  {"id": "anime", "name": "Anime"},
+  {"id": "clocks", "name": "Clocks"}
+]

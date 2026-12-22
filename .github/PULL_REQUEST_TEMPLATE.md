@@ -1,0 +1,4 @@
+- [ ] I made this design or have permission to share it
+- [ ] It has no private photos or personal text
+- [ ] `python tools/gallery.py check` passes
+- [ ] I did not edit `index.json`

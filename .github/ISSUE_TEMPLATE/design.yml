@@ -1,0 +1,39 @@
+name: Share a design
+description: Submit a lock screen or clock made with LockStyles
+title: "Design: "
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Design name
+    validations:
+      required: true
+  - type: input
+    id: author
+    attributes:
+      label: Your name as it should appear in the app
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options: [minimal, photo, depth, dark, colourful, nature, anime, clocks]
+    validations:
+      required: true
+  - type: textarea
+    id: files
+    attributes:
+      label: Files
+      description: Attach the .zip saved from LockStyles and a screenshot of your lock screen
+    validations:
+      required: true
+  - type: checkboxes
+    id: rights
+    attributes:
+      label: Please confirm
+      options:
+        - label: I made this design or have permission to share it
+          required: true
+        - label: It has no private photos or personal text
+          required: true

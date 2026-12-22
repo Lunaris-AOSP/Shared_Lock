@@ -1,0 +1,59 @@
+{
+  "schema": 1,
+  "categories": [
+    {
+      "id": "minimal",
+      "name": "Minimal"
+    },
+    {
+      "id": "photo",
+      "name": "Photo"
+    },
+    {
+      "id": "depth",
+      "name": "Depth"
+    },
+    {
+      "id": "dark",
+      "name": "Dark"
+    },
+    {
+      "id": "colourful",
+      "name": "Colourful"
+    },
+    {
+      "id": "nature",
+      "name": "Nature"
+    },
+    {
+      "id": "anime",
+      "name": "Anime"
+    },
+    {
+      "id": "clocks",
+      "name": "Clocks"
+    }
+  ],
+  "designs": [
+    {
+      "id": "ice",
+      "name": "Ice",
+      "author": "Ghosuto",
+      "description": "Tall clock over a frozen valley, with glass info widgets.",
+      "category": "anime",
+      "tags": [
+        "ice",
+        "winter",
+        "glass",
+        "widgets"
+      ],
+      "kind": "lockscreen",
+      "format": 2,
+      "size": 509272,
+      "sha256": "ddb3b0c0ff2cccf494e1ecf59b9bbaad627a11b6994e8bea04321ff8df2128c7",
+      "preview_sha256": "804702e24b1f9f9a129acd1be9cf21ad964d394f75793d4396a204018c15f63f",
+      "added": "2026-12-22",
+      "featured": false
+    }
+  ]
+}
