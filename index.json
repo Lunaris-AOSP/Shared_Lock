@@ -54,6 +54,26 @@
       "preview_sha256": "804702e24b1f9f9a129acd1be9cf21ad964d394f75793d4396a204018c15f63f",
       "added": "2026-12-22",
       "featured": false
+    },
+    {
+      "id": "sunshine",
+      "name": "Sunshine",
+      "author": "Ghosuto",
+      "description": "Tall brown clock behind a girl holding a bouquet of daisies.",
+      "category": "depth",
+      "tags": [
+        "daisies",
+        "flowers",
+        "illustration",
+        "warm"
+      ],
+      "kind": "lockscreen",
+      "format": 2,
+      "size": 2026015,
+      "sha256": "e731544fd3c8785fc88bb53a792891402248f8b59e75fcfaa2624358e405583c",
+      "preview_sha256": "a39c2e1cb15a04091f4392b8a09410546265a05ae8d9b6749e6d02115ca60a42",
+      "added": "2026-12-22",
+      "featured": false
     }
   ]
 }
