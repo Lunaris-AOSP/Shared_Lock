@@ -10,7 +10,7 @@ Lock screens and clocks shared by Lunaris AOSP users.
 
 ## Share yours
 
-> **Submissions are closed for now.** Only people with access to this repository can send designs.
+Save your lock screen, take a screenshot and [send us both](https://github.com/Lunaris-AOSP/Shared_Lock/issues/new?template=design.yml). The [guide](CONTRIBUTING.md) shows each step.
 
 ## For maintainers
 
