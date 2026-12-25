@@ -116,6 +116,21 @@
       "featured": false
     },
     {
+      "id": "ichigo",
+      "name": "Ichigo",
+      "author": "Prashant",
+      "description": "",
+      "category": "anime",
+      "tags": [],
+      "kind": "lockscreen",
+      "format": 2,
+      "size": 993489,
+      "sha256": "d3c350caa6c049d648b2f743a07deb131d6bfaf5cc002e8247f67f21c07cae58",
+      "preview_sha256": "3b66284e6619c9b2e80cef959047312183949d45179cabbde44f308c46093fa1",
+      "added": "2026-12-25",
+      "featured": false
+    },
+    {
       "id": "maid",
       "name": "Maid",
       "author": "Ghosuto",
