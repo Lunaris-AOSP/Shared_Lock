@@ -101,6 +101,21 @@
       "featured": false
     },
     {
+      "id": "peace-lockscreen",
+      "name": "Peace lockscreen",
+      "author": "AdiXD0",
+      "description": "",
+      "category": "minimal",
+      "tags": [],
+      "kind": "lockscreen",
+      "format": 2,
+      "size": 109460,
+      "sha256": "27475659e6fbc2934fa5382c193921d20c37254ea1e0364c51426ce4b224a1ed",
+      "preview_sha256": "479918fd731e49f283d82e056a82f8f01b04b465e5256aa8ff6afc54b3f9bae4",
+      "added": "2026-12-25",
+      "featured": false
+    },
+    {
       "id": "sunshine",
       "name": "Sunshine",
       "author": "Ghosuto",
