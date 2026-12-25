@@ -66,6 +66,21 @@
       "featured": false
     },
     {
+      "id": "holycrimson",
+      "name": "HolyCrimson",
+      "author": "TwistedVis",
+      "description": "",
+      "category": "dark",
+      "tags": [],
+      "kind": "lockscreen",
+      "format": 2,
+      "size": 101400,
+      "sha256": "269e9cc860aca5501788dad32bf283ce3b050da26cbbf0d0c67d561a2ffd74a5",
+      "preview_sha256": "7502095249b8921da2bc85e886abc01bcf011a87ffd3e0a4043b8f47e9c4d999",
+      "added": "2026-12-25",
+      "featured": false
+    },
+    {
       "id": "ice",
       "name": "Ice",
       "author": "Ghosuto",
