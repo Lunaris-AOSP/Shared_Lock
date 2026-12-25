@@ -71,6 +71,21 @@
       "featured": false
     },
     {
+      "id": "oneplus-red",
+      "name": "Oneplus Red",
+      "author": "Shivam",
+      "description": "",
+      "category": "minimal",
+      "tags": [],
+      "kind": "lockscreen",
+      "format": 2,
+      "size": 234520,
+      "sha256": "8d902b891afb5e8fcd647f632cd8a98fcc928126ef64d09eb33d17b76addc825",
+      "preview_sha256": "281a18e5c6782e64818cc4621f302b164f7d9565e29eea75f32e1c06f88e25d7",
+      "added": "2026-12-25",
+      "featured": false
+    },
+    {
       "id": "sunshine",
       "name": "Sunshine",
       "author": "Ghosuto",
