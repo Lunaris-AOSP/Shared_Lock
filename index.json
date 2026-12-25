@@ -36,6 +36,21 @@
   ],
   "designs": [
     {
+      "id": "glass-angle",
+      "name": "Glass Angle",
+      "author": "Glass Angle",
+      "description": "",
+      "category": "anime",
+      "tags": [],
+      "kind": "lockscreen",
+      "format": 2,
+      "size": 180399,
+      "sha256": "2c7127fe6da5e2c28863f52d05106505797c78fbc6d763167636baa140aa2062",
+      "preview_sha256": "27105a960bd997f1245456ada5bb3bf2ec4cf8afbf393f889a82d0a003012b4d",
+      "added": "2026-12-25",
+      "featured": false
+    },
+    {
       "id": "ice",
       "name": "Ice",
       "author": "Ghosuto",
