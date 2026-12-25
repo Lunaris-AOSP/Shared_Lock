@@ -36,6 +36,21 @@
   ],
   "designs": [
     {
+      "id": "crimson-coloros",
+      "name": "Crimson ColorOS",
+      "author": "alecxtra",
+      "description": "",
+      "category": "clocks",
+      "tags": [],
+      "kind": "lockscreen",
+      "format": 2,
+      "size": 812681,
+      "sha256": "01abb42b364df56ae2ed2cf15ec936ed7617f5b5f9bf4a2c4ec6b05716784761",
+      "preview_sha256": "05629d8827f3d4643f77bc41e5df4a8582fb2b5f0863176a369609bb9e20da07",
+      "added": "2026-12-25",
+      "featured": false
+    },
+    {
       "id": "glass-angle",
       "name": "Glass Angle",
       "author": "Glass Angle",
