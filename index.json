@@ -161,6 +161,21 @@
       "featured": false
     },
     {
+      "id": "masked-man",
+      "name": "Masked Man",
+      "author": "Prashant",
+      "description": "",
+      "category": "nature",
+      "tags": [],
+      "kind": "lockscreen",
+      "format": 2,
+      "size": 319461,
+      "sha256": "2704a80810df734cd2d79647ed9925186dcc634d55d8154bea2296bc6f27ecb7",
+      "preview_sha256": "c2a58202ed1ff3586dd57c299ef00f11c0e30cf0eff7b682b8139f4485553b32",
+      "added": "2026-12-26",
+      "featured": false
+    },
+    {
       "id": "moto-racer",
       "name": "Moto-Racer",
       "author": "Dhanush",
