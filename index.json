@@ -191,6 +191,21 @@
       "featured": false
     },
     {
+      "id": "r2d2",
+      "name": "r2d2",
+      "author": "Mehul",
+      "description": "",
+      "category": "dark",
+      "tags": [],
+      "kind": "lockscreen",
+      "format": 2,
+      "size": 893550,
+      "sha256": "7e92cef7b3a68b578ddf472283467485524b2ddebafae73bb3e4a90165d3ecb5",
+      "preview_sha256": "ad9eb3f1e644ea64e686f391100aa6b19c3680a12c2d95bc72d8697ad7923ea3",
+      "added": "2026-12-26",
+      "featured": false
+    },
+    {
       "id": "sunshine",
       "name": "Sunshine",
       "author": "Ghosuto",
