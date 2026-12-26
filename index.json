@@ -176,6 +176,21 @@
       "featured": false
     },
     {
+      "id": "orange-tiger",
+      "name": "Orange tiger",
+      "author": "Mehul",
+      "description": "",
+      "category": "minimal",
+      "tags": [],
+      "kind": "lockscreen",
+      "format": 2,
+      "size": 669778,
+      "sha256": "7c0e9afb444dd4a4727239f5ceaaa54fe8d5fa391434ef42b68182aa2090fdc2",
+      "preview_sha256": "edb64c16cb2ab72d3f0dcbe457dfed501c3f6b9c39081ccfa1afce584fa8529f",
+      "added": "2026-12-26",
+      "featured": false
+    },
+    {
       "id": "peace-lockscreen",
       "name": "Peace lockscreen",
       "author": "AdiXD0",
