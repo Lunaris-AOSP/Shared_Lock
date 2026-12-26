@@ -266,6 +266,21 @@
       "featured": false
     },
     {
+      "id": "samurai",
+      "name": "Samurai",
+      "author": "Prashant",
+      "description": "",
+      "category": "depth",
+      "tags": [],
+      "kind": "lockscreen",
+      "format": 2,
+      "size": 2125994,
+      "sha256": "b9fc96d340e33cecf0a9230a9ad408e8bf2636139c35155a7d6cc4d4bfea6a7b",
+      "preview_sha256": "f95ef3d9d683a8541c6fc7dcc809f7576d8e6c571850b0df58e0a27caf72d6f3",
+      "added": "2026-12-26",
+      "featured": false
+    },
+    {
       "id": "sunshine",
       "name": "Sunshine",
       "author": "Ghosuto",
