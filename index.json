@@ -329,6 +329,21 @@
       "preview_sha256": "c43a36dec7ea47df285b2a480cddfe66d6e800ad6e2125e4c140310963c15599",
       "added": "2026-12-25",
       "featured": false
+    },
+    {
+      "id": "white-angel",
+      "name": "White Angel",
+      "author": "_Jim_Lover_",
+      "description": "",
+      "category": "anime",
+      "tags": [],
+      "kind": "lockscreen",
+      "format": 2,
+      "size": 3402709,
+      "sha256": "9bb0e6d72e4eeb84bd2ba0c742487b453d55aba97ef5e18ed68398afcfc288f3",
+      "preview_sha256": "0b2505820be87d36369515c22ace4cfd6cd028f7fc9ee2c2b0065cb9e52701b5",
+      "added": "2026-12-26",
+      "featured": false
     }
   ]
 }
