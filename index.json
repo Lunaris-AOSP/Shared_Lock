@@ -36,6 +36,21 @@
   ],
   "designs": [
     {
+      "id": "blue-volt",
+      "name": "BLUE VOLT",
+      "author": "Shivam",
+      "description": "",
+      "category": "colourful",
+      "tags": [],
+      "kind": "lockscreen",
+      "format": 2,
+      "size": 1364883,
+      "sha256": "92c3a2d8bea527efa2dbd3f4a100024de925b44c3681095e6e7e1c451e48ac95",
+      "preview_sha256": "f41770f8515d8b4a70461d5e20439a17ad5a5336e826c3dc4a22aa42e0de74c4",
+      "added": "2026-12-26",
+      "featured": false
+    },
+    {
       "id": "crimson-coloros",
       "name": "Crimson ColorOS",
       "author": "alecxtra",
