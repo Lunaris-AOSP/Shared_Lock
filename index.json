@@ -66,6 +66,21 @@
       "featured": false
     },
     {
+      "id": "dark-angel",
+      "name": "Dark Angel",
+      "author": "_Jim_Lover_",
+      "description": "",
+      "category": "photo",
+      "tags": [],
+      "kind": "lockscreen",
+      "format": 2,
+      "size": 1301761,
+      "sha256": "f42342928ba9acb6c87bd9b1fb14cea851905ecfd29503681bacf5b01fbca11b",
+      "preview_sha256": "d0f3e44980efa49d1f75f50ca72e12ae477719b5959babd74a2553ffe2a93879",
+      "added": "2026-12-26",
+      "featured": false
+    },
+    {
       "id": "flying-city",
       "name": "Flying City",
       "author": "No_Cache",
