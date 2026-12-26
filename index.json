@@ -146,6 +146,21 @@
       "featured": false
     },
     {
+      "id": "jai-shree-ram",
+      "name": "Jai Shree Ram",
+      "author": "Prashant",
+      "description": "",
+      "category": "minimal",
+      "tags": [],
+      "kind": "lockscreen",
+      "format": 2,
+      "size": 580879,
+      "sha256": "e21f08cb0fdb6b6d5b0458a79a74b94bbe35b2323f72e533e06eaf60f02110a5",
+      "preview_sha256": "9dd0db6fca54373aac3287a7b02264d40dc664b302554421c50cf52062d986f7",
+      "added": "2026-12-26",
+      "featured": false
+    },
+    {
       "id": "maid",
       "name": "Maid",
       "author": "Ghosuto",
