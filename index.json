@@ -146,6 +146,21 @@
       "featured": false
     },
     {
+      "id": "moto-racer",
+      "name": "Moto-Racer",
+      "author": "Dhanush",
+      "description": "",
+      "category": "depth",
+      "tags": [],
+      "kind": "lockscreen",
+      "format": 2,
+      "size": 1253511,
+      "sha256": "ae56e7211ec9876f963f14eba5133586b07231729b4a9a53a101e84c5d7e7ce0",
+      "preview_sha256": "d687eb1afd9f5e668693a2a7aa3fd22fd554463c0a52c58832ef4ab7c0b0d7f6",
+      "added": "2026-12-26",
+      "featured": false
+    },
+    {
       "id": "oneplus-red",
       "name": "Oneplus Red",
       "author": "Shivam",
