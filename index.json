@@ -176,6 +176,21 @@
       "featured": false
     },
     {
+      "id": "kyoko-winter",
+      "name": "Kyoko Winter",
+      "author": "vindizel0999",
+      "description": "",
+      "category": "anime",
+      "tags": [],
+      "kind": "lockscreen",
+      "format": 2,
+      "size": 2631348,
+      "sha256": "9fad1c34866e38220fb1940d615bfb5a22e2679f52ffe935ca65d7de8498b70c",
+      "preview_sha256": "7919eadf0fd72ab917291d1996a400ff980a5308f6c8ab2b64753ea0beef580f",
+      "added": "2026-12-26",
+      "featured": false
+    },
+    {
       "id": "maid",
       "name": "Maid",
       "author": "Ghosuto",
