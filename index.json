@@ -251,6 +251,21 @@
       "featured": false
     },
     {
+      "id": "luminous-abyss",
+      "name": "Luminous Abyss",
+      "author": "Akarshit",
+      "description": "",
+      "category": "dark",
+      "tags": [],
+      "kind": "lockscreen",
+      "format": 2,
+      "size": 1107668,
+      "sha256": "d9aabe2b8507d2f6eec25496a4fcc222a7ac71a7bef37f1bee1fd77065f29936",
+      "preview_sha256": "072aafdab01d121779b2f3319f9b78b3f9e239051f47b64fb22b12f922a9b625",
+      "added": "2026-12-27",
+      "featured": false
+    },
+    {
       "id": "maid",
       "name": "Maid",
       "author": "Ghosuto",
