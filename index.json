@@ -111,6 +111,21 @@
       "featured": false
     },
     {
+      "id": "glassy-bold",
+      "name": "Glassy Bold",
+      "author": "Rahul Singh",
+      "description": "",
+      "category": "minimal",
+      "tags": [],
+      "kind": "lockscreen",
+      "format": 2,
+      "size": 441788,
+      "sha256": "b7b6e48ac88fea5a347f114a2883f91ced60b4066bbe6f6c8faa92f95ec8ceb1",
+      "preview_sha256": "267351eb6982636f0486345063ad67ebb4d2fc6104f086ece6172dfad500bca5",
+      "added": "2026-12-27",
+      "featured": false
+    },
+    {
       "id": "holycrimson",
       "name": "HolyCrimson",
       "author": "TwistedVis",
