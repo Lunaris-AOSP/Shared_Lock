@@ -66,6 +66,21 @@
       "featured": false
     },
     {
+      "id": "cyberpunk-edgerunners",
+      "name": "Cyberpunk: Edgerunners",
+      "author": "itsnirox03",
+      "description": "",
+      "category": "depth",
+      "tags": [],
+      "kind": "lockscreen",
+      "format": 2,
+      "size": 4280710,
+      "sha256": "79b15cae4bfa6b2d466a8e5466636d45528f6bb4b940243245d67b9f8d5b9926",
+      "preview_sha256": "2eeab73948ba7400dd2f52874f568f78bf14228c259722afd7319184c179a1b6",
+      "added": "2026-12-27",
+      "featured": false
+    },
+    {
       "id": "dark-angel",
       "name": "Dark Angel",
       "author": "_Jim_Lover_",
