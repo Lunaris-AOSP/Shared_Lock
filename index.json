@@ -36,6 +36,21 @@
   ],
   "designs": [
     {
+      "id": "1xorigin",
+      "name": "1xOrigin",
+      "author": "Prashant",
+      "description": "",
+      "category": "dark",
+      "tags": [],
+      "kind": "lockscreen",
+      "format": 2,
+      "size": 724356,
+      "sha256": "88bb01198faf2bf16228b2cdacf3f8e55ac8aecdae855e971ae067ecbc62d501",
+      "preview_sha256": "2442c4e5e0adc975b8ea884d0c06d01a63e7d75db739074bb69599292a8cf378",
+      "added": "2026-12-27",
+      "featured": false
+    },
+    {
       "id": "blue-volt",
       "name": "BLUE VOLT",
       "author": "Shivam",
