@@ -96,6 +96,21 @@
       "featured": false
     },
     {
+      "id": "eternalight",
+      "name": "EternaLight",
+      "author": "MithunTimothée",
+      "description": "",
+      "category": "minimal",
+      "tags": [],
+      "kind": "clock",
+      "format": 1,
+      "size": 94897,
+      "sha256": "ed1c90b98757b53ffabfc3fe9d2f227ee6e796c72be761687a1c01ae20ae5c9a",
+      "preview_sha256": "b8a69ddc58b365c2fcd9c0f8913318e11b7e6d9d8b199a53b95838c939e58410",
+      "added": "2026-12-27",
+      "featured": false
+    },
+    {
       "id": "flying-city",
       "name": "Flying City",
       "author": "No_Cache",
