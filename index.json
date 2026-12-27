@@ -216,6 +216,21 @@
       "featured": false
     },
     {
+      "id": "horseman-red",
+      "name": "Horseman Red",
+      "author": "DYNAMiC",
+      "description": "",
+      "category": "depth",
+      "tags": [],
+      "kind": "lockscreen",
+      "format": 2,
+      "size": 847562,
+      "sha256": "4b6715d906bb6d766fb77a873e275d69defa902ee9114e9f4b3f4229fa8d4246",
+      "preview_sha256": "dbf0eb7bc0af7e76cc74bff40a8f5b208cb82b78e6d56ecee3c2017f2dae30e6",
+      "added": "2026-12-27",
+      "featured": false
+    },
+    {
       "id": "ice",
       "name": "Ice",
       "author": "Ghosuto",
