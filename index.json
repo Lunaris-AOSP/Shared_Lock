@@ -141,6 +141,21 @@
       "featured": false
     },
     {
+      "id": "friend",
+      "name": "FRIEND",
+      "author": "Prashant",
+      "description": "",
+      "category": "minimal",
+      "tags": [],
+      "kind": "lockscreen",
+      "format": 2,
+      "size": 1906029,
+      "sha256": "a6c799dd712978c13585d74dbadfb50d9f4bf79a45a13702d082c6d6d86fb668",
+      "preview_sha256": "8ef95fdd4aa4c53a76850d26b08a803522d4925fc6f13344429cf5f27813899f",
+      "added": "2026-12-27",
+      "featured": false
+    },
+    {
       "id": "glass-angle",
       "name": "Glass Angle",
       "author": "Glass Angle",
