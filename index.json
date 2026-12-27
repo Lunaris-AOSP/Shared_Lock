@@ -141,6 +141,21 @@
       "featured": false
     },
     {
+      "id": "heartbeat-glassy",
+      "name": "Heartbeat_Glassy",
+      "author": "Rahul Singh",
+      "description": "",
+      "category": "depth",
+      "tags": [],
+      "kind": "lockscreen",
+      "format": 2,
+      "size": 580051,
+      "sha256": "46d90f766ede0bfce93e65272d04d9081da71b033955067d09199bc496187335",
+      "preview_sha256": "3229c01e590d79ef7c638bc0ebbb2a0c2a89ce3850e6b4e92bea459d71fadce0",
+      "added": "2026-12-27",
+      "featured": false
+    },
+    {
       "id": "holycrimson",
       "name": "HolyCrimson",
       "author": "TwistedVis",
