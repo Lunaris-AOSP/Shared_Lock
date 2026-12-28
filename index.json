@@ -476,6 +476,21 @@
       "featured": false
     },
     {
+      "id": "rain",
+      "name": "Rain",
+      "author": "AxionZzz",
+      "description": "",
+      "category": "anime",
+      "tags": [],
+      "kind": "lockscreen",
+      "format": 2,
+      "size": 110806,
+      "sha256": "e87c024a875b8efd926a5faf17d84b793b2310a11793a9d57faac82a2d78fa21",
+      "preview_sha256": "379eb32844b1eeba12c724d4ff0954378c5b557b60b4d8a342aea8ce2fd98213",
+      "added": "2026-12-28",
+      "featured": false
+    },
+    {
       "id": "samurai",
       "name": "Samurai",
       "author": "Prashant",
