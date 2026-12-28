@@ -506,6 +506,21 @@
       "featured": false
     },
     {
+      "id": "spacejork",
+      "name": "spacejork",
+      "author": "okkotsu",
+      "description": "",
+      "category": "minimal",
+      "tags": [],
+      "kind": "lockscreen",
+      "format": 2,
+      "size": 984003,
+      "sha256": "7ea9f21092fdfc6d04cd3eb36263b7acb65c0df6363cde2e90411bcc671780b7",
+      "preview_sha256": "0c02ca632987ace21df0fc7d5ba0ff7590d749b1fb15f95aad20e0641d4f1453",
+      "added": "2026-12-28",
+      "featured": false
+    },
+    {
       "id": "sunshine",
       "name": "Sunshine",
       "author": "Ghosuto",
