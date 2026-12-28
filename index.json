@@ -66,6 +66,21 @@
       "featured": false
     },
     {
+      "id": "cos-depth-effect",
+      "name": "COS Depth Effect",
+      "author": "Drex",
+      "description": "",
+      "category": "depth",
+      "tags": [],
+      "kind": "lockscreen",
+      "format": 2,
+      "size": 424868,
+      "sha256": "6f5e758ef261b2577a9f14e73fedd27bd4ad755435212daa2b5b0f107d33ec66",
+      "preview_sha256": "6101a3f6aa59daa0b86eb02cdca162e0cae8f437a187ef38c530ddaf3d8f9547",
+      "added": "2026-12-28",
+      "featured": false
+    },
+    {
       "id": "crimson-coloros",
       "name": "Crimson ColorOS",
       "author": "alecxtra",
