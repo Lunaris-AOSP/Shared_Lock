@@ -111,6 +111,21 @@
       "featured": false
     },
     {
+      "id": "doom",
+      "name": "DOOM",
+      "author": "Jackal-san",
+      "description": "",
+      "category": "depth",
+      "tags": [],
+      "kind": "lockscreen",
+      "format": 2,
+      "size": 4755342,
+      "sha256": "d29e161934e96acdc695276e92e2ee9f64b22477d70c2b0694537b3b91cb5f86",
+      "preview_sha256": "5a5cb7d1929a38c8c1e089e99dcf45d774b882f066d604ba68f52345c3ceca6a",
+      "added": "2026-12-28",
+      "featured": false
+    },
+    {
       "id": "eternalight",
       "name": "EternaLight",
       "author": "MithunTimothée",
