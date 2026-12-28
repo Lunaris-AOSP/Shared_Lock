@@ -401,6 +401,21 @@
       "featured": false
     },
     {
+      "id": "oneui-style",
+      "name": "Oneui Style",
+      "author": "Drex",
+      "description": "",
+      "category": "depth",
+      "tags": [],
+      "kind": "lockscreen",
+      "format": 2,
+      "size": 377080,
+      "sha256": "1cc1537d070bd9eda3d50bdcfe252494dece8439149d7c74ff377ca6c448e205",
+      "preview_sha256": "e5929f3bfd7df8ee5b165f839e1b0cdcfd4bf6ce00d351188fde8d0917fd5c52",
+      "added": "2026-12-28",
+      "featured": false
+    },
+    {
       "id": "orange-tiger",
       "name": "Orange tiger",
       "author": "Mehul",
