@@ -171,6 +171,21 @@
       "featured": false
     },
     {
+      "id": "flux-clock",
+      "name": "Flux Clock",
+      "author": "Shivam",
+      "description": "",
+      "category": "clocks",
+      "tags": [],
+      "kind": "lockscreen",
+      "format": 2,
+      "size": 250810,
+      "sha256": "7db2ccf3786b9e66b0a9ac6ad91a3c2945cbe361e6cedaca96be9bc0c3ef4442",
+      "preview_sha256": "f87cd5366aae5a69c53ef9c55f3cc2e02b046daf1cd0df37ac6d4f4da23fc175",
+      "added": "2026-12-28",
+      "featured": false
+    },
+    {
       "id": "flying-city",
       "name": "Flying City",
       "author": "No_Cache",
