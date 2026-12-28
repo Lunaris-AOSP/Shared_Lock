@@ -1,0 +1,40 @@
+name: Stats
+on:
+  schedule:
+    - cron: "7,37 * * * *"
+  workflow_run:
+    workflows: [Submit, Index]
+    types: [completed]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: stats
+jobs:
+  stats:
+    if: github.repository == 'Lunaris-AOSP/Shared_Lock'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: python tools/stats.py "$RUNNER_TEMP/stats.json"
+      - name: Publish stats.json to the stats branch
+        run: |
+          blob=$(git hash-object -w "$RUNNER_TEMP/stats.json")
+          tree=$(printf '100644 blob %s\tstats.json\n' "$blob" | git mktree)
+          if git fetch -q origin refs/heads/stats && [ "$(git rev-parse 'FETCH_HEAD^{tree}')" = "$tree" ]; then
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          commit=$(git commit-tree "$tree" -m "Update stats.json")
+          git push -q --force origin "$commit:refs/heads/stats"
