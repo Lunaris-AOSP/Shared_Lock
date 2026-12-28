@@ -276,6 +276,21 @@
       "featured": false
     },
     {
+      "id": "higuruma-jjk",
+      "name": "Higuruma-JJK",
+      "author": "Drex",
+      "description": "",
+      "category": "minimal",
+      "tags": [],
+      "kind": "lockscreen",
+      "format": 2,
+      "size": 1214390,
+      "sha256": "1530ec8719d2cf90dd562cf5303164e43dd845c49b837abf81f4de6645508f64",
+      "preview_sha256": "e0a244f19907532a33410660a5780be2c300b6298147dce153483b0ed4964489",
+      "added": "2026-12-28",
+      "featured": false
+    },
+    {
       "id": "holycrimson",
       "name": "HolyCrimson",
       "author": "TwistedVis",
