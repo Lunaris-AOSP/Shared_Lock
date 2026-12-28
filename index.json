@@ -51,6 +51,21 @@
       "featured": false
     },
     {
+      "id": "ape-king",
+      "name": "Ape King",
+      "author": "Ceaser",
+      "description": "",
+      "category": "depth",
+      "tags": [],
+      "kind": "lockscreen",
+      "format": 2,
+      "size": 1932341,
+      "sha256": "58a6240af4755c93be883cf9f6b3c662caf20bc9a5d23bf16c39e4cb6fbf41d0",
+      "preview_sha256": "a796d46ff4a0d27e8ea7f8978b0b8420da6b2ebd18f324637fb68c23d322f6ac",
+      "added": "2026-12-28",
+      "featured": false
+    },
+    {
       "id": "blue-volt",
       "name": "BLUE VOLT",
       "author": "Shivam",
