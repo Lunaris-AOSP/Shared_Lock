@@ -416,6 +416,21 @@
       "featured": false
     },
     {
+      "id": "meadow",
+      "name": "Meadow",
+      "author": "Meadow",
+      "description": "",
+      "category": "anime",
+      "tags": [],
+      "kind": "lockscreen",
+      "format": 2,
+      "size": 1777083,
+      "sha256": "d48680c3e2a276f92f63147ac98ea9021f7723d6bec147a19631d9ce3d74af8f",
+      "preview_sha256": "312b0e061259c02c7acb35148fc089e15890b530fcd308bec306d83ee264254b",
+      "added": "2026-12-28",
+      "featured": false
+    },
+    {
       "id": "moto-racer",
       "name": "Moto-Racer",
       "author": "Dhanush",
