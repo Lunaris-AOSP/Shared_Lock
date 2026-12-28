@@ -66,6 +66,21 @@
       "featured": false
     },
     {
+      "id": "black-spidey",
+      "name": "Black Spidey",
+      "author": "Ꭺʏᴜꜱʜ (\"ガーネット\")",
+      "description": "",
+      "category": "dark",
+      "tags": [],
+      "kind": "lockscreen",
+      "format": 2,
+      "size": 392971,
+      "sha256": "7ec0b9aa963be0b5a6b95675e25c634d34d13d14f4324ee85946f17b16079e4b",
+      "preview_sha256": "4737060dd4d24dd9ff0335571205ab9be51744f41fbbb7932cb1dca914151c37",
+      "added": "2026-12-28",
+      "featured": false
+    },
+    {
       "id": "blue-volt",
       "name": "BLUE VOLT",
       "author": "Shivam",
