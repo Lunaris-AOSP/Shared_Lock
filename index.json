@@ -476,6 +476,21 @@
       "featured": false
     },
     {
+      "id": "minimal-disable-wallpaper-zoom",
+      "name": "Minimal(disable wallpaper zoom)",
+      "author": "itsnirox03",
+      "description": "",
+      "category": "minimal",
+      "tags": [],
+      "kind": "lockscreen",
+      "format": 2,
+      "size": 2164766,
+      "sha256": "bec15e37829af3a2cc74b31e429b5d7d1da02bc5abd61924b21ffe5637c58b2d",
+      "preview_sha256": "a2c13757bff12723f19ef77d4a17ea8ba56388309a736b653c05223d3e77a52d",
+      "added": "2026-12-29",
+      "featured": false
+    },
+    {
       "id": "moto-racer",
       "name": "Moto-Racer",
       "author": "Dhanush",
