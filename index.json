@@ -96,6 +96,21 @@
       "featured": false
     },
     {
+      "id": "bloomed-sky",
+      "name": "Bloomed sky",
+      "author": "çläwREX",
+      "description": "",
+      "category": "nature",
+      "tags": [],
+      "kind": "lockscreen",
+      "format": 2,
+      "size": 886308,
+      "sha256": "877ebf916a9ebad5fc29a2b7d44ca0fd78393ffdd1f822228050af10c8bbd517",
+      "preview_sha256": "e0f757f20b69a5f09f7284e012cbc03784432fc3f49d8f9bf77eefb61c992d7d",
+      "added": "2026-12-29",
+      "featured": false
+    },
+    {
       "id": "blue-volt",
       "name": "BLUE VOLT",
       "author": "Shivam",
