@@ -686,6 +686,21 @@
       "featured": false
     },
     {
+      "id": "srk-staring-at-clock",
+      "name": "SRK staring at clock",
+      "author": "Drex",
+      "description": "",
+      "category": "dark",
+      "tags": [],
+      "kind": "lockscreen",
+      "format": 2,
+      "size": 1114816,
+      "sha256": "ae7d8a07ccd5425985ef6f3c068633b819d4c2ff654155932bc02beb196190e4",
+      "preview_sha256": "d14f7e109af23c8a716ab32cd2c887abc28d40c94d890cee0a54cea1eaa3648b",
+      "added": "2026-12-29",
+      "featured": false
+    },
+    {
       "id": "sunshine",
       "name": "Sunshine",
       "author": "Ghosuto",
