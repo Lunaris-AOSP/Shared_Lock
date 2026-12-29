@@ -701,6 +701,21 @@
       "featured": false
     },
     {
+      "id": "spidy",
+      "name": "Spidy",
+      "author": "Rahul Singh",
+      "description": "",
+      "category": "depth",
+      "tags": [],
+      "kind": "lockscreen",
+      "format": 2,
+      "size": 1851457,
+      "sha256": "02794fe939042b31dfbd74d52e44d5058103c255557b81140ce33dbf122191ca",
+      "preview_sha256": "f63bad06e543d89a46e49bf1a70d8d7c92efa9102b2385a79887cfde70472275",
+      "added": "2026-12-29",
+      "featured": false
+    },
+    {
       "id": "srk-smoking",
       "name": "SRK : Smoking",
       "author": "Drex",
