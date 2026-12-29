@@ -641,6 +641,21 @@
       "featured": false
     },
     {
+      "id": "skyline-dreamer",
+      "name": "Skyline Dreamer",
+      "author": "ᗷᑌ丅ᑕᕼᗴᖇ",
+      "description": "",
+      "category": "minimal",
+      "tags": [],
+      "kind": "lockscreen",
+      "format": 2,
+      "size": 1598276,
+      "sha256": "e7e63abc0679283ca6c24a5cceee57cca0aeaabd4e0bc3375fa9d2931e66ebd8",
+      "preview_sha256": "53502c8b4e8d6df13d6166149ec70f9d32fc721a74331b47c9e3ddd8862a27d0",
+      "added": "2026-12-29",
+      "featured": false
+    },
+    {
       "id": "spacejork",
       "name": "spacejork",
       "author": "okkotsu",
