@@ -671,6 +671,21 @@
       "featured": false
     },
     {
+      "id": "spiderman-simple",
+      "name": "Spiderman Simple",
+      "author": "itsnirox03",
+      "description": "",
+      "category": "minimal",
+      "tags": [],
+      "kind": "lockscreen",
+      "format": 2,
+      "size": 3482915,
+      "sha256": "13bc542441bc27d54488f7edb76fcd69cd29d033c2d069d196d63c70212f4e09",
+      "preview_sha256": "dbe2a1f576f2f3ff4f7f08fb0f19abe5332079e55643cf37fe29413e768f1968",
+      "added": "2026-12-29",
+      "featured": false
+    },
+    {
       "id": "srk-smoking",
       "name": "SRK : Smoking",
       "author": "Drex",
