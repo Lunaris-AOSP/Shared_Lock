@@ -671,6 +671,21 @@
       "featured": false
     },
     {
+      "id": "srk-smoking",
+      "name": "SRK : Smoking",
+      "author": "Drex",
+      "description": "",
+      "category": "depth",
+      "tags": [],
+      "kind": "lockscreen",
+      "format": 2,
+      "size": 1159637,
+      "sha256": "e4d6b4f7f44f78280330df4217cf3935a3de433fad986992bda2fb5befeb5709",
+      "preview_sha256": "4804a715438a978bc355f9442777cfd6fbdbbdd5008c40afed178e0a1ae52786",
+      "added": "2026-12-29",
+      "featured": false
+    },
+    {
       "id": "sunshine",
       "name": "Sunshine",
       "author": "Ghosuto",
