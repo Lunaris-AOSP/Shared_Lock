@@ -641,6 +641,21 @@
       "featured": false
     },
     {
+      "id": "peace",
+      "name": "Peace",
+      "author": "Ghost",
+      "description": "",
+      "category": "nature",
+      "tags": [],
+      "kind": "lockscreen",
+      "format": 2,
+      "size": 1468887,
+      "sha256": "6f94bcec0d6717308c808d398ff7b1b913e9d4fc6b1f18a5837630d06a281b87",
+      "preview_sha256": "c808104658793b6dbea98635fbde05e948a30483ccc441bd65472914300bdeeb",
+      "added": "2026-12-29",
+      "featured": false
+    },
+    {
       "id": "peace-lockscreen",
       "name": "Peace lockscreen",
       "author": "AdiXD0",
