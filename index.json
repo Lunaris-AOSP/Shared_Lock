@@ -66,6 +66,21 @@
       "featured": false
     },
     {
+      "id": "baki-dark",
+      "name": "BAKI DARK",
+      "author": "Ꭺʏᴜꜱʜ (\"ガーネット\")",
+      "description": "",
+      "category": "dark",
+      "tags": [],
+      "kind": "lockscreen",
+      "format": 2,
+      "size": 1418355,
+      "sha256": "3f9c9c8b5cea701705dc02c70e5efa7cc23449da74ffe25997caaf777d2ab329",
+      "preview_sha256": "8cb83bcaeea252492bbc9c0b7db51d893d695c660dfe81b55f4fa81fc18854f4",
+      "added": "2026-12-29",
+      "featured": false
+    },
+    {
       "id": "black-spidey",
       "name": "Black Spidey",
       "author": "Ꭺʏᴜꜱʜ (\"ガーネット\")",
