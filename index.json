@@ -291,6 +291,21 @@
       "featured": false
     },
     {
+      "id": "gameofsquid",
+      "name": "GameOfSquid",
+      "author": "13r Admin",
+      "description": "",
+      "category": "minimal",
+      "tags": [],
+      "kind": "clock",
+      "format": 1,
+      "size": 13476,
+      "sha256": "204507f8d2a899e69d03a680d67c547d806128a715924a9ba17ec1b424338189",
+      "preview_sha256": "d4cc1f7564e7c9ebdca04b407538b11c7aee2ed0087aec1e915b7e4006db5933",
+      "added": "2026-12-29",
+      "featured": false
+    },
+    {
       "id": "glass-angle",
       "name": "Glass Angle",
       "author": "Glass Angle",
