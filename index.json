@@ -656,6 +656,21 @@
       "featured": false
     },
     {
+      "id": "pubg",
+      "name": "PUBG",
+      "author": "itsnirox03",
+      "description": "",
+      "category": "depth",
+      "tags": [],
+      "kind": "lockscreen",
+      "format": 2,
+      "size": 8183113,
+      "sha256": "718ab9d529669a18326ee78094240ac25388880b71b44a599827d139bdfdfdc0",
+      "preview_sha256": "102173b61860d66eff684b7e4617ab87d4b36297892784fdbf07f905b317197d",
+      "added": "2026-12-29",
+      "featured": false
+    },
+    {
       "id": "r2d2",
       "name": "r2d2",
       "author": "Mehul",
