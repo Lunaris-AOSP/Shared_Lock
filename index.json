@@ -476,6 +476,21 @@
       "featured": false
     },
     {
+      "id": "mercedes-amg-petronas",
+      "name": "Mercedes-AMG Petronas",
+      "author": "Ichiigoo07",
+      "description": "",
+      "category": "minimal",
+      "tags": [],
+      "kind": "lockscreen",
+      "format": 2,
+      "size": 628731,
+      "sha256": "f6ce1f3e7913c6962aa802912148e0ff26ae0a738fec96d6ec73d3966caef230",
+      "preview_sha256": "f213c4d80f303ba77442a185b806db0ef2c79ad7f612e12a6549250f7be1d5d4",
+      "added": "2026-12-29",
+      "featured": false
+    },
+    {
       "id": "minimal-disable-wallpaper-zoom",
       "name": "Minimal(disable wallpaper zoom)",
       "author": "itsnirox03",
