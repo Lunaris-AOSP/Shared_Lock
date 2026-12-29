@@ -536,6 +536,21 @@
       "featured": false
     },
     {
+      "id": "ninja",
+      "name": "Ninja",
+      "author": "RSJ",
+      "description": "",
+      "category": "anime",
+      "tags": [],
+      "kind": "lockscreen",
+      "format": 2,
+      "size": 158543,
+      "sha256": "a78b60b414bc83ca839d3f780379b72db3b65e7adc46c8934899684894aa511c",
+      "preview_sha256": "deffd1bdc1508288d87fc8c4e7a0786be8267ea942fa9d4d54f0ab63c357d4dd",
+      "added": "2026-12-29",
+      "featured": false
+    },
+    {
       "id": "oneplus-red",
       "name": "Oneplus Red",
       "author": "Shivam",
