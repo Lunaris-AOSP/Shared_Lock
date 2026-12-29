@@ -401,6 +401,21 @@
       "featured": false
     },
     {
+      "id": "joker",
+      "name": "Joker",
+      "author": "itsnirox03",
+      "description": "",
+      "category": "depth",
+      "tags": [],
+      "kind": "lockscreen",
+      "format": 2,
+      "size": 4948738,
+      "sha256": "4476962f9f5cf70891700f916da81fe04722e4e561ef5d7ed16526ddaf84e531",
+      "preview_sha256": "6009f1a23fa8a1a173f029b6fdb063e682be5368b21434f55200ee4ad497c523",
+      "added": "2026-12-29",
+      "featured": false
+    },
+    {
       "id": "kyoko-winter",
       "name": "Kyoko Winter",
       "author": "vindizel0999",
