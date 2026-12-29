@@ -186,6 +186,21 @@
       "featured": false
     },
     {
+      "id": "f1-rb22",
+      "name": "F1-RB22",
+      "author": "Ichiigoo07",
+      "description": "",
+      "category": "minimal",
+      "tags": [],
+      "kind": "lockscreen",
+      "format": 2,
+      "size": 361723,
+      "sha256": "e8d3b79b67bbaadde576537e26d993c82c30800a0d612ef9f5a1d095caeb23cf",
+      "preview_sha256": "9b7e550b313a95e93ea380cd3568a6fe208acf3ac380a93f0b9bc4fb106c6b4b",
+      "added": "2026-12-29",
+      "featured": false
+    },
+    {
       "id": "flux-clock",
       "name": "Flux Clock",
       "author": "Shivam",
