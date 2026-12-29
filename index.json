@@ -776,6 +776,21 @@
       "featured": false
     },
     {
+      "id": "spidy-neon",
+      "name": "Spidy_neon",
+      "author": "Rahul Singh",
+      "description": "",
+      "category": "depth",
+      "tags": [],
+      "kind": "lockscreen",
+      "format": 2,
+      "size": 682693,
+      "sha256": "6210017910f46652c606119dcb8516552a5d622cb47b8aca530bc3bad7a1783d",
+      "preview_sha256": "3b1bdd5f64080eafabb53fd961cbcf0abc77157d74cc4778d880ac7fef941f66",
+      "added": "2026-12-29",
+      "featured": false
+    },
+    {
       "id": "srk-smoking",
       "name": "SRK : Smoking",
       "author": "Drex",
