@@ -596,6 +596,21 @@
       "featured": false
     },
     {
+      "id": "silver-surfer",
+      "name": "Silver Surfer",
+      "author": "AxionZzz",
+      "description": "",
+      "category": "minimal",
+      "tags": [],
+      "kind": "lockscreen",
+      "format": 2,
+      "size": 980445,
+      "sha256": "e716aae96baa2a957124bd3e400b857da96d72729f6c7b6f85a0c19c22e2105e",
+      "preview_sha256": "d397049fb0079ecdd15047cc150e383bf304c9ed3b902189a02c631982eba19b",
+      "added": "2026-12-29",
+      "featured": false
+    },
+    {
       "id": "spacejork",
       "name": "spacejork",
       "author": "okkotsu",
