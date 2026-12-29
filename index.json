@@ -126,6 +126,21 @@
       "featured": false
     },
     {
+      "id": "bully-maguire",
+      "name": "bully maguire",
+      "author": "13r Admin",
+      "description": "",
+      "category": "clocks",
+      "tags": [],
+      "kind": "lockscreen",
+      "format": 2,
+      "size": 110780,
+      "sha256": "5d119ecf9a04062ed6cc0e2671ae4feee82937a7bdcbe1b96065d7443d451ab9",
+      "preview_sha256": "a3f49597325eee64afdb0bf8fa353522459139ffbed467e902116607d07cd053",
+      "added": "2026-12-29",
+      "featured": false
+    },
+    {
       "id": "cos-depth-effect",
       "name": "COS Depth Effect",
       "author": "Drex",
