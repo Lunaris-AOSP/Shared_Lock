@@ -186,6 +186,21 @@
       "featured": false
     },
     {
+      "id": "crimson-ridge",
+      "name": "Crimson Ridge",
+      "author": "NoEscape.exe",
+      "description": "",
+      "category": "dark",
+      "tags": [],
+      "kind": "lockscreen",
+      "format": 2,
+      "size": 189438,
+      "sha256": "54c05f36f64142174dafd42766df5acbb3816ae294e5101cf4266354c056447f",
+      "preview_sha256": "cca266be931af929f03337afefd81f9671d5393c42502c604777487f02aa1b18",
+      "added": "2026-12-30",
+      "featured": false
+    },
+    {
       "id": "cyberpunk-edgerunners",
       "name": "Cyberpunk: Edgerunners",
       "author": "itsnirox03",
