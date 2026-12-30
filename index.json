@@ -461,6 +461,21 @@
       "featured": false
     },
     {
+      "id": "joker-simple",
+      "name": "Joker Simple",
+      "author": "itsnirox03",
+      "description": "",
+      "category": "depth",
+      "tags": [],
+      "kind": "lockscreen",
+      "format": 2,
+      "size": 4521920,
+      "sha256": "ec5439722f61c44a687f656170851ccf7b1be775517c782210304e9bef789153",
+      "preview_sha256": "a14c041622f436ebe73892c1cf5fb619145d56577940bbe1435326c340c4d3a4",
+      "added": "2026-12-30",
+      "featured": false
+    },
+    {
       "id": "kyoko-winter",
       "name": "Kyoko Winter",
       "author": "vindizel0999",
