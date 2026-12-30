@@ -66,6 +66,21 @@
       "featured": false
     },
     {
+      "id": "aurora-cabin",
+      "name": "Aurora Cabin",
+      "author": "NoEscape.exe",
+      "description": "",
+      "category": "nature",
+      "tags": [],
+      "kind": "lockscreen",
+      "format": 2,
+      "size": 227460,
+      "sha256": "87324473d607603d2ff321e5adf7711578576af600c925106904d80fd850708f",
+      "preview_sha256": "3ffa402a029e591ac39b7bb8a92079d91d3e33d23d5b04273916387dd71e6efd",
+      "added": "2026-12-30",
+      "featured": false
+    },
+    {
       "id": "baki-dark",
       "name": "BAKI DARK",
       "author": "Ꭺʏᴜꜱʜ (\"ガーネット\")",
