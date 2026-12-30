@@ -461,6 +461,21 @@
       "featured": false
     },
     {
+      "id": "joker-depth",
+      "name": "Joker Depth",
+      "author": "itsnirox03",
+      "description": "",
+      "category": "depth",
+      "tags": [],
+      "kind": "lockscreen",
+      "format": 2,
+      "size": 1962224,
+      "sha256": "a85813a705fd2d5a5d355e8358f647abea3cedad7289891a16ebea98fa32de4c",
+      "preview_sha256": "cadb1bc036fcf1c39114e1199d8a4b0b8898d27dcb3a1c3612c76ce1f66d23d7",
+      "added": "2026-12-30",
+      "featured": false
+    },
+    {
       "id": "joker-simple",
       "name": "Joker Simple",
       "author": "itsnirox03",
