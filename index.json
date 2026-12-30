@@ -806,6 +806,21 @@
       "featured": false
     },
     {
+      "id": "sasuke-uchiha",
+      "name": "Sasuke Uchiha",
+      "author": "itsnirox03(I'm not the creator)",
+      "description": "",
+      "category": "dark",
+      "tags": [],
+      "kind": "lockscreen",
+      "format": 2,
+      "size": 101395,
+      "sha256": "98e07cb6507b02409a40f07fff46c8e7705ed8b93d61fb2c8138c5c51dbcc3b0",
+      "preview_sha256": "c1a9affd09cf8d596ae09c3cbafa671121683c60f352e91a5c83423058f09f2e",
+      "added": "2026-12-30",
+      "featured": false
+    },
+    {
       "id": "silver-surfer",
       "name": "Silver Surfer",
       "author": "AxionZzz",
