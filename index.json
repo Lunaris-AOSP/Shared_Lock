@@ -156,6 +156,21 @@
       "featured": false
     },
     {
+      "id": "clock-tower",
+      "name": "Clock Tower",
+      "author": "Saad2145",
+      "description": "",
+      "category": "depth",
+      "tags": [],
+      "kind": "lockscreen",
+      "format": 2,
+      "size": 1050647,
+      "sha256": "9d271dbb0e8288527e919aa6021387ca27ca8d28e7da4fdea39b5bbe89ee737a",
+      "preview_sha256": "ec670b7067b0bd018cb1381a705a1185a227317a7212a29286f969e3f3bdc525",
+      "added": "2026-12-31",
+      "featured": false
+    },
+    {
       "id": "cool-obito",
       "name": "Cool Obito",
       "author": "Ahanaf sahariar samit",
