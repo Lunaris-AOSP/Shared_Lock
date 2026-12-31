@@ -246,6 +246,21 @@
       "featured": false
     },
     {
+      "id": "dodge-challenger",
+      "name": "Dodge Challenger",
+      "author": "Ahanaf sahariar samit",
+      "description": "",
+      "category": "depth",
+      "tags": [],
+      "kind": "lockscreen",
+      "format": 2,
+      "size": 670380,
+      "sha256": "f3dde5532f1836e9dfbb479a6588e3fb6a4cbe0edc1dbc3aeb8eaebc9866f879",
+      "preview_sha256": "caff970038e460c2a8832202ee61d4f0b0574a7a6159806da0b62c50d958425a",
+      "added": "2026-12-31",
+      "featured": false
+    },
+    {
       "id": "doom",
       "name": "DOOM",
       "author": "Jackal-san",
