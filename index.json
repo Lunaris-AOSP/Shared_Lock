@@ -396,6 +396,21 @@
       "featured": false
     },
     {
+      "id": "gentleman-depth",
+      "name": "Gentleman depth",
+      "author": "Ahanaf sahariar samit",
+      "description": "",
+      "category": "minimal",
+      "tags": [],
+      "kind": "lockscreen",
+      "format": 2,
+      "size": 473608,
+      "sha256": "ab0eb9e8dff02c16ec0595c3bf0dff3be6e143199224c4c9603296c31666c461",
+      "preview_sha256": "6889f6aa7b1a1d9420f0ac177e9eda2365d83832b9996e07ba7ada03c65aaee3",
+      "added": "2026-12-31",
+      "featured": false
+    },
+    {
       "id": "glass-angle",
       "name": "Glass Angle",
       "author": "Glass Angle",
