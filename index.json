@@ -156,6 +156,21 @@
       "featured": false
     },
     {
+      "id": "cool-obito",
+      "name": "Cool Obito",
+      "author": "Ahanaf sahariar samit",
+      "description": "",
+      "category": "anime",
+      "tags": [],
+      "kind": "lockscreen",
+      "format": 2,
+      "size": 209995,
+      "sha256": "81ce65e76c1b811024a969aa21ea05f448a1f76ef800b5196816e7a16e9d0b38",
+      "preview_sha256": "ed20c9c704a1853ced2106c6b0b65cc8c449684e43532f75ab77c17ae32a611d",
+      "added": "2026-12-31",
+      "featured": false
+    },
+    {
       "id": "cos-depth-effect",
       "name": "COS Depth Effect",
       "author": "Drex",
