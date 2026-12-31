@@ -1094,6 +1094,21 @@
       "preview_sha256": "0b2505820be87d36369515c22ace4cfd6cd028f7fc9ee2c2b0065cb9e52701b5",
       "added": "2026-12-26",
       "featured": false
+    },
+    {
+      "id": "zoro",
+      "name": "ZORO",
+      "author": "itsnirox03",
+      "description": "",
+      "category": "anime",
+      "tags": [],
+      "kind": "lockscreen",
+      "format": 2,
+      "size": 4034209,
+      "sha256": "87be0f6253c1728a74ec26fb1da33550417e9515fc0743e97d11d831d59ecbef",
+      "preview_sha256": "780c055b49f71c84517c280aa5a0244c47971559a3e48e9300de7220da54dce7",
+      "added": "2026-12-31",
+      "featured": false
     }
   ]
 }
