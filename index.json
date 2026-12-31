@@ -441,6 +441,21 @@
       "featured": false
     },
     {
+      "id": "gojo",
+      "name": "GOJO",
+      "author": "itsnirox03",
+      "description": "",
+      "category": "anime",
+      "tags": [],
+      "kind": "lockscreen",
+      "format": 2,
+      "size": 3744047,
+      "sha256": "adcfbeb9f83ccaf747793ff2169d5a4002ff89cffee1fe59016d7fa6dc627c7b",
+      "preview_sha256": "69e4831fef613e1992d5d6d37dd1b47880fd778d2fdfe03d2b45461fdeac50af",
+      "added": "2026-12-31",
+      "featured": false
+    },
+    {
       "id": "heartbeat-glassy",
       "name": "Heartbeat_Glassy",
       "author": "Rahul Singh",
