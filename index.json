@@ -276,6 +276,21 @@
       "featured": false
     },
     {
+      "id": "flux-2",
+      "name": "Flux 2",
+      "author": "Shivam",
+      "description": "",
+      "category": "dark",
+      "tags": [],
+      "kind": "lockscreen",
+      "format": 2,
+      "size": 618321,
+      "sha256": "5ea9c22996ee8096bd3542963a2e96862a0ea4b7939451482bb7997a8d8531ec",
+      "preview_sha256": "246a4496ddd349349cf3a8f6594d028ac69c2db29ebadf8b06e4bc7e34e1d1dd",
+      "added": "2026-12-31",
+      "featured": false
+    },
+    {
       "id": "flux-clock",
       "name": "Flux Clock",
       "author": "Shivam",
