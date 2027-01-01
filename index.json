@@ -546,6 +546,21 @@
       "featured": false
     },
     {
+      "id": "halku",
+      "name": "Halku",
+      "author": "Saad2145",
+      "description": "",
+      "category": "minimal",
+      "tags": [],
+      "kind": "lockscreen",
+      "format": 2,
+      "size": 112638,
+      "sha256": "1d7c4421583ff06dea42386827eb1e358472ad4d5ba88dfbbeb8708af5901ca0",
+      "preview_sha256": "11bd29fb65333a8971186035a7f63e22622244b7c3c97933f2df0c2532e13ca8",
+      "added": "2027-01-01",
+      "featured": false
+    },
+    {
       "id": "heartbeat-glassy",
       "name": "Heartbeat_Glassy",
       "author": "Rahul Singh",
