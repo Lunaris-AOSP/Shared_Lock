@@ -111,6 +111,21 @@
       "featured": false
     },
     {
+      "id": "bakugo-mha",
+      "name": "Bakugo MHA",
+      "author": "itsnirox03",
+      "description": "",
+      "category": "anime",
+      "tags": [],
+      "kind": "lockscreen",
+      "format": 2,
+      "size": 4544188,
+      "sha256": "fb90cd7514bf60fb08712a2f2f7a52b4d441ee0670c01039163bd1994fd4114e",
+      "preview_sha256": "06d1d038198154c1887aeefa2af001a65a7d324c76dec9e19692166e709d4c17",
+      "added": "2027-01-01",
+      "featured": false
+    },
+    {
       "id": "basudev-krishna",
       "name": "Basudev Krishna",
       "author": "Drex",
