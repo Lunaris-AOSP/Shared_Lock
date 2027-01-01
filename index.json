@@ -1291,6 +1291,21 @@
       "featured": false
     },
     {
+      "id": "tanjiro",
+      "name": "TANJIRO",
+      "author": "itsnirox03",
+      "description": "",
+      "category": "anime",
+      "tags": [],
+      "kind": "lockscreen",
+      "format": 2,
+      "size": 3058512,
+      "sha256": "f91b5f47a49e6916213104b9da873bf3f07c7e201dd60b39a018b3033f63d8e5",
+      "preview_sha256": "f5f145f30cda1adacd1e9e268886a119d1b180533bab6546f4f0ac398773171d",
+      "added": "2027-01-01",
+      "featured": false
+    },
+    {
       "id": "train-tilted-aesthetic",
       "name": "Train:Tilted Aesthetic",
       "author": "Drex",
