@@ -686,6 +686,21 @@
       "featured": false
     },
     {
+      "id": "marlboro",
+      "name": "Marlboro",
+      "author": "Drex",
+      "description": "",
+      "category": "depth",
+      "tags": [],
+      "kind": "lockscreen",
+      "format": 2,
+      "size": 2245726,
+      "sha256": "7484c66bbb486f9e3dbf15e9fdd8434ad29593d19d3bc7840f21588407ca8796",
+      "preview_sha256": "ba9e19af76c10f135de0653637a6ab44ff4f9bf4ddd42e9311a58dabbf04da81",
+      "added": "2027-01-01",
+      "featured": false
+    },
+    {
       "id": "masked-man",
       "name": "Masked Man",
       "author": "Prashant",
