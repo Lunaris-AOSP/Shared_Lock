@@ -111,6 +111,21 @@
       "featured": false
     },
     {
+      "id": "basudev-krishna",
+      "name": "Basudev Krishna",
+      "author": "Drex",
+      "description": "",
+      "category": "dark",
+      "tags": [],
+      "kind": "lockscreen",
+      "format": 2,
+      "size": 1993415,
+      "sha256": "c8edfcc83574a31eba21134c8956758f3806ebacc1c1a84504ed39dd8584d5f0",
+      "preview_sha256": "d9b1afc4b880fd6878c7bed2cb984ead9fc02af71cd75586db96c3e41069fcad",
+      "added": "2027-01-01",
+      "featured": false
+    },
+    {
       "id": "black-spidey",
       "name": "Black Spidey",
       "author": "Ꭺʏᴜꜱʜ (\"ガーネット\")",
