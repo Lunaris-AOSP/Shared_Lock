@@ -171,6 +171,21 @@
       "featured": false
     },
     {
+      "id": "color-os-16-cat",
+      "name": "COLOR OS 16 CAT",
+      "author": "ɮɨֆɦռօɨ",
+      "description": "",
+      "category": "nature",
+      "tags": [],
+      "kind": "lockscreen",
+      "format": 2,
+      "size": 1351703,
+      "sha256": "eca0b7459923c2c4824144d03d9769bf7b7218778ba300c3dbdd67010a440287",
+      "preview_sha256": "f4ff1d9e57e264bdf11dc8e33b79b66d3135e993f7aaa17ec6aeed5b6fcf4754",
+      "added": "2027-01-01",
+      "featured": false
+    },
+    {
       "id": "cool-obito",
       "name": "Cool Obito",
       "author": "Ahanaf sahariar samit",
