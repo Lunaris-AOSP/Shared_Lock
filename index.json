@@ -546,6 +546,21 @@
       "featured": false
     },
     {
+      "id": "golden-hour",
+      "name": "Golden Hour",
+      "author": "Pallav",
+      "description": "",
+      "category": "nature",
+      "tags": [],
+      "kind": "clock",
+      "format": 1,
+      "size": 6927,
+      "sha256": "27b57c455499cbeb8c89e062ceb39d0c251bee04a57aa71cc5b1fd344a0dc66e",
+      "preview_sha256": "69b31b3729e83579a6ba5ec062d0992ae037f0f4e195ce45b438f61ba435b9d6",
+      "added": "2027-01-01",
+      "featured": false
+    },
+    {
       "id": "halku",
       "name": "Halku",
       "author": "Saad2145",
