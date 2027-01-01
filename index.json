@@ -746,6 +746,21 @@
       "featured": false
     },
     {
+      "id": "lost-in-the-sky",
+      "name": "Lost in the sky",
+      "author": "Drex",
+      "description": "",
+      "category": "nature",
+      "tags": [],
+      "kind": "lockscreen",
+      "format": 2,
+      "size": 1156167,
+      "sha256": "4c149847d2334fec1734e30cb4c225652ab70f64412287a30265f3adab77a1e5",
+      "preview_sha256": "9d8992cd42006c33c5a1924c3b08f42beab0d6ef02ae84b05121edc46b760f8f",
+      "added": "2027-01-01",
+      "featured": false
+    },
+    {
       "id": "luminous-abyss",
       "name": "Luminous Abyss",
       "author": "Akarshit",
