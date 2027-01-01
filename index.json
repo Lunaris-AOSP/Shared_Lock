@@ -186,6 +186,21 @@
       "featured": false
     },
     {
+      "id": "colorful-road-artistic",
+      "name": "Colorful Road Artistic",
+      "author": "ɮɨֆɦռօɨ",
+      "description": "",
+      "category": "colourful",
+      "tags": [],
+      "kind": "lockscreen",
+      "format": 2,
+      "size": 2079549,
+      "sha256": "0872038a4b9f358773d798683cc5e6ed6f5e5aabed18ce024feb9389f9b1b25f",
+      "preview_sha256": "ea06460945972f61ca26cceb707892ee721ab1540baaf2304f97a86e2ffda659",
+      "added": "2027-01-01",
+      "featured": false
+    },
+    {
       "id": "cool-obito",
       "name": "Cool Obito",
       "author": "Ahanaf sahariar samit",
