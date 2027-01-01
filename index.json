@@ -1271,6 +1271,21 @@
       "featured": false
     },
     {
+      "id": "sukuna",
+      "name": "Sukuna",
+      "author": "itsnirox03",
+      "description": "",
+      "category": "anime",
+      "tags": [],
+      "kind": "lockscreen",
+      "format": 2,
+      "size": 3931691,
+      "sha256": "5c643dc4ba78dc890fa7963809f7d035427b81eb2cb29938592af875d1340d0a",
+      "preview_sha256": "b0b5afb6bff47c8af2f0808db1aca4d9ffa21d48411da00ecf2c74dad6e6c94b",
+      "added": "2027-01-01",
+      "featured": false
+    },
+    {
       "id": "sunshine",
       "name": "Sunshine",
       "author": "Ghosuto",
