@@ -216,6 +216,21 @@
       "featured": false
     },
     {
+      "id": "cloud",
+      "name": "Cloud",
+      "author": "Saad2145",
+      "description": "",
+      "category": "minimal",
+      "tags": [],
+      "kind": "lockscreen",
+      "format": 2,
+      "size": 94250,
+      "sha256": "fe981182c07dc7beb74c7c4e6d85c2b5cfc024b1d68e6eaca7f2b1f8aa80698e",
+      "preview_sha256": "ab3a37c73f74709ed7b969da60f71931bea54d8e4ad908452be3934d516ca312",
+      "added": "2027-01-01",
+      "featured": false
+    },
+    {
       "id": "color-os-16-cat",
       "name": "COLOR OS 16 CAT",
       "author": "ɮɨֆɦռօɨ",
