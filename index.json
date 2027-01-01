@@ -51,6 +51,21 @@
       "featured": false
     },
     {
+      "id": "anime-girl",
+      "name": "Anime Girl",
+      "author": "itsnirox03",
+      "description": "",
+      "category": "anime",
+      "tags": [],
+      "kind": "lockscreen",
+      "format": 2,
+      "size": 5694274,
+      "sha256": "f89bde361281822c9a0a60c4ec50e76130b928eb7bf805b62e03e12ab28552d1",
+      "preview_sha256": "6c77e55720aefc037bb65e4cb7252fa6726751200dd97c3366f2c6ae3270d276",
+      "added": "2027-01-01",
+      "featured": false
+    },
+    {
       "id": "ape-king",
       "name": "Ape King",
       "author": "Ceaser",
