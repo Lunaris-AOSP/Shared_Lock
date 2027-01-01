@@ -1166,6 +1166,21 @@
       "featured": false
     },
     {
+      "id": "spiderman-dark",
+      "name": "Spiderman Dark",
+      "author": "itsnirox03",
+      "description": "",
+      "category": "dark",
+      "tags": [],
+      "kind": "lockscreen",
+      "format": 2,
+      "size": 2297138,
+      "sha256": "261ce7e9223d988255129a3c4bd918059a8c75014f6566dcdf6b63bb5a971053",
+      "preview_sha256": "1e93592bdfa7cca254a7875956b5647b87bb9b738c0fd57b5047a5f71bfc2940",
+      "added": "2027-01-01",
+      "featured": false
+    },
+    {
       "id": "spiderman-simple",
       "name": "Spiderman Simple",
       "author": "itsnirox03",
