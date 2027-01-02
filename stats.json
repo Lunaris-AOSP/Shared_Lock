@@ -1,0 +1,401 @@
+{
+  "schema": 1,
+  "designs": {
+    "1xorigin": {
+      "downloads": 10,
+      "stars": 0
+    },
+    "anime-girl": {
+      "downloads": 1,
+      "stars": 0
+    },
+    "ape-king": {
+      "downloads": 6,
+      "stars": 0
+    },
+    "aurora-cabin": {
+      "downloads": 5,
+      "stars": 1
+    },
+    "baki-dark": {
+      "downloads": 7,
+      "stars": 0
+    },
+    "bakugo-mha": {
+      "downloads": 6,
+      "stars": 2
+    },
+    "basudev-krishna": {
+      "downloads": 0,
+      "stars": 0
+    },
+    "black-spidey": {
+      "downloads": 13,
+      "stars": 0
+    },
+    "bloomed-sky": {
+      "downloads": 15,
+      "stars": 0
+    },
+    "blue-volt": {
+      "downloads": 1,
+      "stars": 0
+    },
+    "bully-maguire": {
+      "downloads": 2,
+      "stars": 0
+    },
+    "clock-tower": {
+      "downloads": 13,
+      "stars": 0
+    },
+    "cloud": {
+      "downloads": 12,
+      "stars": 1
+    },
+    "color-os-16-cat": {
+      "downloads": 8,
+      "stars": 2
+    },
+    "colorful-road-artistic": {
+      "downloads": 15,
+      "stars": 2
+    },
+    "cool-obito": {
+      "downloads": 25,
+      "stars": 1
+    },
+    "cos-depth-effect": {
+      "downloads": 10,
+      "stars": 0
+    },
+    "crimson-coloros": {
+      "downloads": 11,
+      "stars": 0
+    },
+    "crimson-ridge": {
+      "downloads": 13,
+      "stars": 0
+    },
+    "cyberpunk-edgerunners": {
+      "downloads": 8,
+      "stars": 2
+    },
+    "dark-angel": {
+      "downloads": 10,
+      "stars": 3
+    },
+    "dark-depth": {
+      "downloads": 2,
+      "stars": 1
+    },
+    "dodge-challenger": {
+      "downloads": 9,
+      "stars": 1
+    },
+    "doom": {
+      "downloads": 6,
+      "stars": 0
+    },
+    "esdeath": {
+      "downloads": 6,
+      "stars": 3
+    },
+    "eternalight": {
+      "downloads": 0,
+      "stars": 0
+    },
+    "f1-rb22": {
+      "downloads": 2,
+      "stars": 0
+    },
+    "flower-minimal": {
+      "downloads": 5,
+      "stars": 1
+    },
+    "flux-2": {
+      "downloads": 7,
+      "stars": 0
+    },
+    "flux-clock": {
+      "downloads": 16,
+      "stars": 0
+    },
+    "flying-city": {
+      "downloads": 10,
+      "stars": 0
+    },
+    "friend": {
+      "downloads": 0,
+      "stars": 0
+    },
+    "gameofsquid": {
+      "downloads": 6,
+      "stars": 0
+    },
+    "gentleman-depth": {
+      "downloads": 7,
+      "stars": 1
+    },
+    "glass-angle": {
+      "downloads": 1,
+      "stars": 0
+    },
+    "glassy-bold": {
+      "downloads": 1,
+      "stars": 0
+    },
+    "gojo": {
+      "downloads": 5,
+      "stars": 1
+    },
+    "golden-hour": {
+      "downloads": 16,
+      "stars": 1
+    },
+    "gooey-clock-nos5": {
+      "downloads": 2,
+      "stars": 0
+    },
+    "halku": {
+      "downloads": 3,
+      "stars": 0
+    },
+    "heartbeat-glassy": {
+      "downloads": 10,
+      "stars": 2
+    },
+    "higuruma-jjk": {
+      "downloads": 7,
+      "stars": 0
+    },
+    "holycrimson": {
+      "downloads": 4,
+      "stars": 0
+    },
+    "horseman-red": {
+      "downloads": 4,
+      "stars": 0
+    },
+    "ice": {
+      "downloads": 18,
+      "stars": 0
+    },
+    "ichigo": {
+      "downloads": 15,
+      "stars": 0
+    },
+    "jai-shree-ram": {
+      "downloads": 0,
+      "stars": 0
+    },
+    "joker": {
+      "downloads": 6,
+      "stars": 1
+    },
+    "joker-depth": {
+      "downloads": 17,
+      "stars": 0
+    },
+    "joker-simple": {
+      "downloads": 8,
+      "stars": 1
+    },
+    "kyoko-winter": {
+      "downloads": 8,
+      "stars": 1
+    },
+    "lost-in-the-sky": {
+      "downloads": 17,
+      "stars": 1
+    },
+    "luminous-abyss": {
+      "downloads": 2,
+      "stars": 0
+    },
+    "magazine-style": {
+      "downloads": 1,
+      "stars": 0
+    },
+    "maid": {
+      "downloads": 16,
+      "stars": 0
+    },
+    "marlboro": {
+      "downloads": 5,
+      "stars": 0
+    },
+    "masked-man": {
+      "downloads": 13,
+      "stars": 0
+    },
+    "meadow": {
+      "downloads": 7,
+      "stars": 0
+    },
+    "mercedes-amg-petronas": {
+      "downloads": 2,
+      "stars": 1
+    },
+    "messi-owning-the-ls": {
+      "downloads": 1,
+      "stars": 0
+    },
+    "minimal-disable-wallpaper-zoom": {
+      "downloads": 23,
+      "stars": 2
+    },
+    "motivation": {
+      "downloads": 6,
+      "stars": 1
+    },
+    "moto-racer": {
+      "downloads": 15,
+      "stars": 1
+    },
+    "neymar-jr-pure-aura": {
+      "downloads": 0,
+      "stars": 0
+    },
+    "ninja": {
+      "downloads": 3,
+      "stars": 0
+    },
+    "oneplus-red": {
+      "downloads": 8,
+      "stars": 0
+    },
+    "oneui-style": {
+      "downloads": 13,
+      "stars": 0
+    },
+    "orange-tiger": {
+      "downloads": 0,
+      "stars": 0
+    },
+    "originos": {
+      "downloads": 11,
+      "stars": 0
+    },
+    "peace": {
+      "downloads": 11,
+      "stars": 2
+    },
+    "peace-lockscreen": {
+      "downloads": 5,
+      "stars": 0
+    },
+    "porsche-911": {
+      "downloads": 10,
+      "stars": 0
+    },
+    "porsche-911-minimal": {
+      "downloads": 8,
+      "stars": 1
+    },
+    "porsche-scenery": {
+      "downloads": 42,
+      "stars": 0
+    },
+    "porsche-sidephase": {
+      "downloads": 22,
+      "stars": 0
+    },
+    "pubg": {
+      "downloads": 2,
+      "stars": 0
+    },
+    "r2d2": {
+      "downloads": 6,
+      "stars": 0
+    },
+    "rain": {
+      "downloads": 8,
+      "stars": 1
+    },
+    "sakurada-hane": {
+      "downloads": 4,
+      "stars": 2
+    },
+    "samurai": {
+      "downloads": 26,
+      "stars": 0
+    },
+    "sasuke-uchiha": {
+      "downloads": 6,
+      "stars": 0
+    },
+    "silver-surfer": {
+      "downloads": 11,
+      "stars": 0
+    },
+    "skyline-dreamer": {
+      "downloads": 22,
+      "stars": 2
+    },
+    "spacejork": {
+      "downloads": 6,
+      "stars": 1
+    },
+    "spiderman-dark": {
+      "downloads": 4,
+      "stars": 0
+    },
+    "spiderman-simple": {
+      "downloads": 6,
+      "stars": 0
+    },
+    "spidy": {
+      "downloads": 20,
+      "stars": 0
+    },
+    "spidy-neon": {
+      "downloads": 11,
+      "stars": 0
+    },
+    "srk-smoking": {
+      "downloads": 3,
+      "stars": 0
+    },
+    "srk-staring-at-clock": {
+      "downloads": 9,
+      "stars": 0
+    },
+    "sukuna": {
+      "downloads": 6,
+      "stars": 1
+    },
+    "sunshine": {
+      "downloads": 15,
+      "stars": 0
+    },
+    "tanjiro": {
+      "downloads": 4,
+      "stars": 1
+    },
+    "thor-tall": {
+      "downloads": 10,
+      "stars": 1
+    },
+    "train-tilted-aesthetic": {
+      "downloads": 23,
+      "stars": 0
+    },
+    "twistedflower": {
+      "downloads": 9,
+      "stars": 0
+    },
+    "white-angel": {
+      "downloads": 4,
+      "stars": 1
+    },
+    "zero": {
+      "downloads": 0,
+      "stars": 0
+    },
+    "zoro": {
+      "downloads": 5,
+      "stars": 0
+    }
+  }
+}
