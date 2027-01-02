@@ -1351,6 +1351,21 @@
       "featured": false
     },
     {
+      "id": "thor-tall",
+      "name": "Thor_tall",
+      "author": "Rahul Singh",
+      "description": "",
+      "category": "minimal",
+      "tags": [],
+      "kind": "lockscreen",
+      "format": 2,
+      "size": 867605,
+      "sha256": "ab0e3d7d66070dd23cab1832391cb1c94c2388605a70bcb29a9eda5ddc1f2202",
+      "preview_sha256": "f107689da44500feda327f6371bee6ce03b105f6199f675202ad0b9b36a35cc0",
+      "added": "2027-01-02",
+      "featured": false
+    },
+    {
       "id": "train-tilted-aesthetic",
       "name": "Train:Tilted Aesthetic",
       "author": "Drex",
