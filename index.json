@@ -396,6 +396,21 @@
       "featured": false
     },
     {
+      "id": "esdeath",
+      "name": "Esdeath",
+      "author": "gautmxncm",
+      "description": "",
+      "category": "minimal",
+      "tags": [],
+      "kind": "lockscreen",
+      "format": 2,
+      "size": 2126043,
+      "sha256": "9f2245bb348e08c46ea46435b73274a8a8643578fab3685534a1ed5a24273462",
+      "preview_sha256": "5dfb6c0a53b56b0b784d95e1fe6bc1a0f910aa3d311d0ac59004da6710e5e2d3",
+      "added": "2027-01-02",
+      "featured": false
+    },
+    {
       "id": "eternalight",
       "name": "EternaLight",
       "author": "MithunTimothée",
