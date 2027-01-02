@@ -351,6 +351,21 @@
       "featured": false
     },
     {
+      "id": "dark-depth",
+      "name": "Dark Depth",
+      "author": "itsnirox03",
+      "description": "",
+      "category": "dark",
+      "tags": [],
+      "kind": "lockscreen",
+      "format": 2,
+      "size": 3536025,
+      "sha256": "8a3913ac3ec3cf59a7f5a6bb592f9873f8a02d76299310cd132fa18f99cad07b",
+      "preview_sha256": "ae30e0c72bc8e1c7c04943e28991421779cf96d8833b56fe31fcc9a4667b39f4",
+      "added": "2027-01-02",
+      "featured": false
+    },
+    {
       "id": "dodge-challenger",
       "name": "Dodge Challenger",
       "author": "Ahanaf sahariar samit",
