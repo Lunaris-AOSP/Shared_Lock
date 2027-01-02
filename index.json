@@ -606,6 +606,21 @@
       "featured": false
     },
     {
+      "id": "gooey-clock-nos5",
+      "name": "Gooey Clock (NOS5)",
+      "author": "13r admins",
+      "description": "",
+      "category": "minimal",
+      "tags": [],
+      "kind": "clock",
+      "format": 1,
+      "size": 2718,
+      "sha256": "fc90c493752f9729c5f54f36b51bac94e51fdf3cf88a8f47370b87f7dab2cef5",
+      "preview_sha256": "cef4d5c65cc88f8629c412cdb41f681f532a76b9c1c2aefa73ab3b46969e6e3f",
+      "added": "2027-01-02",
+      "featured": false
+    },
+    {
       "id": "halku",
       "name": "Halku",
       "author": "Saad2145",
