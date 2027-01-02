@@ -411,6 +411,21 @@
       "featured": false
     },
     {
+      "id": "flower-minimal",
+      "name": "FLOWER MINIMAL",
+      "author": "ʋɨքʊʟ ɮɨֆɦռօɨ",
+      "description": "",
+      "category": "minimal",
+      "tags": [],
+      "kind": "lockscreen",
+      "format": 2,
+      "size": 436363,
+      "sha256": "57c7e1127cbfac0cd64cf2e6de94dc2ed2778dad1405923eceba33c3829699a9",
+      "preview_sha256": "0fa234d4f7348a929450f67fa9205c6db2488dd4c4c3c15203b19d6033d8b552",
+      "added": "2027-01-02",
+      "featured": false
+    },
+    {
       "id": "flux-2",
       "name": "Flux 2",
       "author": "Shivam",
