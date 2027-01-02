@@ -821,6 +821,21 @@
       "featured": false
     },
     {
+      "id": "magazine-style",
+      "name": "Magazine style",
+      "author": "Aarav_12",
+      "description": "",
+      "category": "minimal",
+      "tags": [],
+      "kind": "lockscreen",
+      "format": 2,
+      "size": 2473971,
+      "sha256": "98c5adc3cec355c6361b546e7aff47741684b81addb9e377dfe2853bbe7121b9",
+      "preview_sha256": "6d4fdad975586b3fd6a2695c269bf624ef572805643d272f488c4c8020ac5864",
+      "added": "2027-01-02",
+      "featured": false
+    },
+    {
       "id": "maid",
       "name": "Maid",
       "author": "Ghosuto",
