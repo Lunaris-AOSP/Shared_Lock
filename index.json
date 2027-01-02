@@ -1501,6 +1501,21 @@
       "featured": false
     },
     {
+      "id": "zero",
+      "name": "Zero",
+      "author": "Akhil",
+      "description": "",
+      "category": "anime",
+      "tags": [],
+      "kind": "lockscreen",
+      "format": 2,
+      "size": 206476,
+      "sha256": "20fba55586c73967c5630b8c041482fe797d0f634b477c23b371285d2d7b5b12",
+      "preview_sha256": "11ebcfdf156dcfa0656391cee6ed48d88637044208ad7ef0e852272da4c556d0",
+      "added": "2027-01-02",
+      "featured": false
+    },
+    {
       "id": "zoro",
       "name": "ZORO",
       "author": "itsnirox03",
